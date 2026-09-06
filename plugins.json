@@ -1,0 +1,86 @@
+[
+    {
+        "url": "https://raw.githubusercontent.com/codeiva11/iva4u-builds/builds/BollyFlix.cs3",
+        "status": 1,
+        "version": 26,
+        "name": "BollyFlix",
+        "internalName": "BollyFlix",
+        "authors": [
+            "codeiva11"
+        ],
+        "description": "BollyFlix - Download HD Movies & Web Series",
+        "fileSize": 87944,
+        "repositoryUrl": "https://github.com/codeiva11/iva4u-builds",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://bollyflix.church/wp-content/uploads/2023/05/Bollyflix-movies.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-4423d9d1389dda6941410f31199990c3fef8978df43afc7f4bdb2738029f1aac"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/codeiva11/iva4u-builds/builds/HDhub4u.cs3",
+        "status": 1,
+        "version": 24,
+        "name": "HDhub4u",
+        "internalName": "HDhub4u",
+        "authors": [
+            "codeiva11"
+        ],
+        "description": "HDhub4u - Download HD Movies & Web Series",
+        "fileSize": 89552,
+        "repositoryUrl": "https://github.com/codeiva11/iva4u-builds",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://new13.hdhub4u.cl/wp-content/uploads/2021/05/hdhub4ulogo.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-5f8e5619868f932c2feb42f7432649c45d953dce91da8578908014b0bebfbab0"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/codeiva11/iva4u-builds/builds/MoviesDrive.cs3",
+        "status": 1,
+        "version": 32,
+        "name": "MoviesDrive",
+        "internalName": "MoviesDrive",
+        "authors": [
+            "codeiva11"
+        ],
+        "description": "MoviesDrive - Download HD Movies & Web Series in 4K",
+        "fileSize": 96689,
+        "repositoryUrl": "https://github.com/codeiva11/iva4u-builds",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://new4.moviesdrive.cyou/wp-content/uploads/2026/01/cropped-Gemini_Generated_Image_qt93aqt93aqt93aq-1-192x192.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-91568c80c4d6fe279906a1ce1d7e29dd3e884c5093fed142f4e7862f9194b518"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/codeiva11/iva4u-builds/builds/TheMoviesFlix.cs3",
+        "status": 1,
+        "version": 16,
+        "name": "TheMoviesFlix",
+        "internalName": "TheMoviesFlix",
+        "authors": [
+            "codeiva11"
+        ],
+        "description": "TheMoviesFlix - Download HD Movies & Web Series in 480p, 720p, 1080p",
+        "fileSize": 87273,
+        "repositoryUrl": "https://github.com/codeiva11/iva4u-builds",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "iconUrl": "https://themoviesflix.fly/wp-content/uploads/2025/09/moviesflix-favicon-300x300.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-81a7530f5e1d196f8988397ce028be0abe3ead7e1f762a5bf58364f3dfc6bc3a"
+    }
+]
